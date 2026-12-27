@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.env
+shop_db.json
+products_db.json
+orders.csv
+.DS_Store
