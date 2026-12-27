@@ -35,7 +35,9 @@ ADMIN_ID = int(ADMIN_ID_RAW)
 GROUP_ID = int(GROUP_ID_RAW)
 
 BASE_DIR = Path(__file__).resolve().parent
-DB_FILE = BASE_DIR / "shop_db.json"
+# Railway volume ulangan bo'lsa, ma'lumotlar o'sha yerda saqlanadi (deployda o'chmaydi)
+DATA_DIR = Path(os.getenv("RAILWAY_VOLUME_MOUNT_PATH") or BASE_DIR)
+DB_FILE = DATA_DIR / "shop_db.json"
 
 
 class AddItem(StatesGroup):
