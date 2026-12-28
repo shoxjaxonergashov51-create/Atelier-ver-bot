@@ -274,7 +274,7 @@ def admin_order_kb(order_id: int) -> InlineKeyboardMarkup:
         inline_keyboard=[
             [
                 InlineKeyboardButton(text="✅ Qabul qilindi", callback_data=f"ord:accept:{order_id}"),
-                InlineKeyboardButton(text=" callback_data=f"ord:cancel:{order_id}"),
+                InlineKeyboardButton(text="❌ Bekor qilish", callback_data=f"ord:cancel:{order_id}"),
             ]
         ]
     )
